@@ -141,6 +141,8 @@ Para instalar podemos rodar o seguinte comando ou adicionar via a interface do C
 
 [Anthropic | SuperPowers](https://claude.com/plugins/superpowers)
 
+-> claude plugin install superpowers@claude-plugins-official
+
 ### Brainstorm 
 
 Essa é uma skill que eu uso muito para realizar brainstorm sobre ideias ou funcionalidades em um projeto.
